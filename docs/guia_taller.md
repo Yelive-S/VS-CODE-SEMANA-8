@@ -83,7 +83,11 @@ Ubica los siguientes elementos:
 - Area del editor de codigo.
 
 **Evidencia:** en la bitacora escribe que paneles y menus encontraste.
-
+Panel del explorador: permite visualizar y organizar los archivos y carpetas del proyecto.
+Archivo src/produccion_finca.py: archivo donde se encuentra el código principal del programa.
+Menú Terminal: opción que permite abrir y gestionar la terminal del editor.
+Terminal integrada: espacio donde se ejecutan comandos y programas sin salir del entorno.
+Área del editor de código: zona central donde se escribe y modifica el código fuente.
 ---
 
 ## Paso 3: Abrir el programa

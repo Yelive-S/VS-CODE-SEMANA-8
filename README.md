@@ -13,7 +13,20 @@ Al finalizar, el estudiante debe entregar en Moodle:
 2. Capturas del proceso en la carpeta `evidencias/capturas`.
 3. Bitacora diligenciada en `docs/bitacora_estudiante.md`.
 4. Codigo ejecutado correctamente en `src/produccion_finca.py`.
-5. Respuestas de analisis en `docs/respuestas_analisis.md`.
+5. Respuestas de analisis diligenciadas en `docs/respuestas_analisis.md`.
+6. Registro de acciones completado en `evidencias/registro_acciones.md`.
+
+## Avance realizado
+
+En este proyecto ya se completaron los siguientes elementos:
+
+- Datos generales de la bitacora con los integrantes del grupo.
+- Descripcion de la apertura de la carpeta en Visual Studio Code.
+- Registro de comandos y atajos utilizados.
+- Datos ingresados, resultados obtenidos y verificacion manual.
+- Explicacion de ajustes realizados para mejorar el procedimiento.
+- Respuestas de analisis del taller.
+- Tabla de registro de acciones con resultados y capturas relacionadas.
 
 ## Estructura del proyecto
 
@@ -73,4 +86,15 @@ python3 src/produccion_finca.py
 | Deshacer | Ctrl + Z |
 
 ## Recomendacion
-Antes de ejecutar el programa, lee completamente `docs/guia_taller.md`.
+Antes de entregar el taller, revisa:
+
+- `docs/bitacora_estudiante.md`
+- `docs/respuestas_analisis.md`
+- `evidencias/registro_acciones.md`
+- `evidencias/capturas`
+
+Tambien verifica que el programa se ejecute correctamente con:
+
+```bash
+python src/produccion_finca.py
+```
